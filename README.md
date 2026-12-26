@@ -19,3 +19,4 @@ and gradient descent
 pip install numpy matplotlib
 python main.py
 ```
+
