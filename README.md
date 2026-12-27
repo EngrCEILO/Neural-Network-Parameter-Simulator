@@ -1,4 +1,4 @@
-# Neural Network Parameter Simulator
+# Parameter_Simulator-Neural_Network
 
 Interactive Python simulator that visualizes how
 weight, bias, and learning rate affect a single neuron.
